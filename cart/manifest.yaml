@@ -36,7 +36,7 @@ spec:
     spec:
       containers:
       - name: cart
-        image: joindevops/cart:v1
+        image: meddlasaikumar/roboshop:cart-v1
         imagePullPolicy: Always
         envFrom:
         - configMapRef:
